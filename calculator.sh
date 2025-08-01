@@ -1,1 +1,5 @@
-a=c+d
+#!/bin/bash
+
+
+#Addition
+a=1+2
